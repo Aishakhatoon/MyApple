@@ -1,0 +1,52 @@
+.navbar-nav{
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+}
+.button{
+    border-radius: 50%;
+}
+.gradient-text {
+  background: linear-gradient(to right, blue, red);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/* Scrolling effect */
+.scrolling-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.scrolling-track {
+  animation: scroll-left 25s linear infinite;
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* Image sizing for desktop */
+.scrolling-track img {
+  height: 150px;
+  width: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) { /* Tablet */
+  .scrolling-track img {
+    height: 120px;
+  }
+  .scrolling-track {
+    animation-duration: 20s; /* thoda fast */
+  }
+}
+
+@media (max-width: 576px) { /* Mobile */
+  .scrolling-track img {
+    height: 90px;
+  }
+  .scrolling-track {
+    animation-duration: 15s; /* aur fast */
+  }
+}
